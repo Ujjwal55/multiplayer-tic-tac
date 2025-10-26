@@ -1,0 +1,18 @@
+# Node
+node_modules/
+.npm/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Build
+.next/
+build/
+dist/
+coverage/
+
+# OS/Editors
+.DS_Store
+.vscode/
